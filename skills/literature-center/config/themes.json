@@ -1,0 +1,98 @@
+{
+  "themes": [
+    {
+      "week": 1,
+      "name": "AI + 机器学习",
+      "icon": "🤖",
+      "keywords": [
+        "artificial intelligence spine",
+        "machine learning spinal",
+        "deep learning vertebra",
+        "neural network spine surgery",
+        "AI radiomics spine"
+      ],
+      "focus": "影像诊断、预后预测、手术规划",
+      "daily_directions": {
+        "monday": {"key": "hot", "name": "前沿热点", "icon": "🔥"},
+        "tuesday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "wednesday": {"key": "deep", "name": "深度研究", "icon": "📚"},
+        "thursday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "friday": {"key": "applied", "name": "应用导向", "icon": "💡"},
+        "saturday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "sunday": {"key": "general", "name": "综合方向", "icon": "📖"}
+      }
+    },
+    {
+      "week": 2,
+      "name": "有限元与生物力学",
+      "icon": "🔬",
+      "keywords": [
+        "finite element spine",
+        "biomechanics spinal",
+        "spine modeling",
+        "load analysis vertebra",
+        "internal fixation biomechanics"
+      ],
+      "focus": "脊柱建模、载荷分析、内固定优化",
+      "daily_directions": {
+        "monday": {"key": "hot", "name": "前沿热点", "icon": "🔥"},
+        "tuesday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "wednesday": {"key": "deep", "name": "深度研究", "icon": "📚"},
+        "thursday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "friday": {"key": "applied", "name": "应用导向", "icon": "💡"},
+        "saturday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "sunday": {"key": "general", "name": "综合方向", "icon": "📖"}
+      }
+    },
+    {
+      "week": 3,
+      "name": "影像学创新",
+      "icon": "📷",
+      "keywords": [
+        "radiomics spine",
+        "deep learning MRI spine",
+        "CT imaging vertebra",
+        "multimodal fusion spine",
+        "image segmentation spinal"
+      ],
+      "focus": "放射组学、深度学习、多模态融合",
+      "daily_directions": {
+        "monday": {"key": "hot", "name": "前沿热点", "icon": "🔥"},
+        "tuesday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "wednesday": {"key": "deep", "name": "深度研究", "icon": "📚"},
+        "thursday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "friday": {"key": "applied", "name": "应用导向", "icon": "💡"},
+        "saturday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "sunday": {"key": "general", "name": "综合方向", "icon": "📖"}
+      }
+    },
+    {
+      "week": 4,
+      "name": "3D 打印与个性化",
+      "icon": "🖨️",
+      "keywords": [
+        "3D printing spine",
+        "patient-specific implant",
+        "custom spinal",
+        "AR navigation spine",
+        "surgical planning 3D"
+      ],
+      "focus": "定制植入物、术前规划、AR 导航",
+      "daily_directions": {
+        "monday": {"key": "hot", "name": "前沿热点", "icon": "🔥"},
+        "tuesday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "wednesday": {"key": "deep", "name": "深度研究", "icon": "📚"},
+        "thursday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "friday": {"key": "applied", "name": "应用导向", "icon": "💡"},
+        "saturday": {"key": "general", "name": "综合方向", "icon": "📖"},
+        "sunday": {"key": "general", "name": "综合方向", "icon": "📖"}
+      }
+    }
+  ],
+  "filter_criteria": {
+    "min_impact_factor": 3.0,
+    "min_citations": 50,
+    "year_range": 2,
+    "max_daily_papers": 1
+  }
+}
